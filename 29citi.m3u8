@@ -41,9 +41,9 @@ https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8|Referer=https://www.visio
 #KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
 https://aktasari.pages.dev/ion26/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QU5UVg/manifest.mpd
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8|Referer=https://www.visionplus.id/
-#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/583/583-LOGO-m.png" group-title="LOKAL",iNews
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dM0SYrN/rcti.png" group-title="LOKAL",RCTI
 #EXTVLCOPT:http-user-agent=android-R+ (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-https://linier-inews.rctiplus.id/inews-sdi.m3u8|Referer=https://www.rctiplus.com/
+https://linier-inews.rctiplus.id/rcti-sdi.m3u8|Referer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv|Referer=https://www.rctiplus.com/
 #EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/nasional/transtv.jpg" group-title="LOKAL",TransTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
@@ -119,11 +119,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8?app_type=web&userid=li
 #EXTINF:-1 group-title="ASIA" tvg-logo="https://raw.githubusercontent.com/lipis/flag-icons/refs/heads/main/flags/4x3/th.svg",Thailand
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4eabd5db684248a98c5124fbb0687bde:d2f7a6f45b3c48678ca69c91d7823c25
-https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/24/24.mpd
+#https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/24/24.mpd
+https://live-us1.thaimomo.com/live-as/chpptv-1/index.m3u8
 https://live-us1.thaimomo.com/live-as/chpptv-3/playlist.m3u8
-#EXTINF:-1 group-title="OLAHRAGA" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",RedBull
-#https://jmp2.uk/plu-5e7cb84a172a0f0007da69e4.m3u8
-https://raw.githubusercontent.com/mbasongan/mbanjaran/refs/heads/main/mts.m3u8
 #EXTINF:-1 group-title="EURO" tvg-logo="https://raw.githubusercontent.com/lipis/flag-icons/refs/heads/main/flags/4x3/ru.svg",Russia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://raw.githubusercontent.com/mbasongan/mbanjaran/refs/heads/main/ru.m3u8
