@@ -34,7 +34,8 @@ https://flv.intechmedia.net/live/ch109.m3u8|user-agent=YouTV/1.5.6-prod.release 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
 #https://aktasari.pages.dev/ion26/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/UkNUSS1DaGFubmVs/manifest.mpd
-#https://rplus.inisemar.my.id/rcti.m3u8|Referer=https://www.rctiplus.com/
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8|Referer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/rcti.m3u8|Referer=https://www.rctiplus.com/
 http://qtv.my.id/vision/index.m3u8?id=1|Referer=https://www.rctiplus.com/
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/V37y7jf/trans7.png" group-title="LOKAL",Trans7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
@@ -129,6 +130,7 @@ https://dsgtq5sngxkde.cloudfront.net/musictv/index.m3u8|Referer=https://www.visi
 https://mic.siar.us/mic/live/playlist.m3u8
 #EXTINF:-1 group-title="EURO" tvg-logo="https://raw.githubusercontent.com/lipis/flag-icons/refs/heads/main/flags/4x3/ru.svg",Russia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BCCSDKDDSSH6DS/15438/index.m3u8
 https://raw.githubusercontent.com/mbasongan/mbanjaran/refs/heads/main/ru.m3u8
 #EXTINF:-1 group-title="DAKWAH" tvg-id="00" tvg-logo="https://i.imgur.com/bTktkcr.png",Ashiil TV
 https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8|Referer=https://ashiil.tv/
