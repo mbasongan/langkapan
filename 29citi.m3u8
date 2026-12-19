@@ -125,7 +125,7 @@ https://live-us1.thaimomo.com/live-as/chpptv-3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4.mbahnunungonline.net/img/r0SVEF9.png?v=1.0.0.1" group-title="MUSIK",MiC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #https://5bf7b725107e5.streamlock.net/bahanaradio/bahanaradio/playlist.m3u8
-#https://dsgtq5sngxkde.cloudfront.net/musictv/index.m3u8|Referer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/musictv/index.m3u8|Referer=https://www.visionplus.id/
 https://mic.siar.us/mic/live/playlist.m3u8
 #EXTINF:-1 group-title="EURO" tvg-logo="https://raw.githubusercontent.com/lipis/flag-icons/refs/heads/main/flags/4x3/ru.svg",Russia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -158,7 +158,7 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/mas
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L26/6b640fa2/a765d074.isml/.mpd
 https://ott.tv5monde.com/Content/HLS/Live/channel(pacifique)/variant.m3u8
 #EXTINF:-1 tvg-logo="https://p7.hiclipart.com/preview/66/318/337/rotana-group-rotana-records-television-channel-rotana-cinema-advertising-logo.jpg" group-title="MUSIK",MuzArabic
-http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
+http://istream.binarywaves.com:8081/hls/arabica/arabicatv_480/index.m3u8
 https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8|Referer=https://rotana.net/
 #EXTINF:-1 tvg-logo="https://images.indihometv.com/assets/88_WARNER_2025_03_17_15_11_51.png" group-title="HIBURAN",WTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 
